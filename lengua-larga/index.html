@@ -65,7 +65,7 @@ input{width:100%;min-height:50px;border:3px solid var(--tinta);border-radius:16p
 
 .boda{--sol:#FFF3E2;--crema:#FFE1A0}
 .boda .reloj{background:#ffc23c90}.boda .lengua{color:#FFF3E2}.boda .lengua.negra{color:#FFF3E2}.boda .grande,.boda #estado,.boda #control{color:#FFF3E2}.boda #control button{background:#FFC23C}.boda .ops .mia{color:#FFF3E2}.boda .ops b{color:#FFF3E2}.boda .ops .mia b{background:#FFC23C;color:#2A1028}
-.foto{display:block;width:calc(100% + 36px);margin:0 -18px;height:min(66vw,280px);object-fit:cover}
+.foto{display:block;width:calc(100% + 36px);margin:0 -18px;height:min(66vw,280px);object-fit:cover;object-position:50% 22%}
 .foto+.lengua{margin-top:-16px}
 .corta .foto{height:min(50vw,230px)}.corta .lengua{padding:22px 26px 58px}.corta .lengua h1{font-size:42px}.corta .lengua::after{height:26px;bottom:18px}
 .fpreg{display:block;width:100%;height:min(27vh,210px);object-fit:cover;border-radius:20px}
@@ -2511,7 +2511,7 @@ let[k,a]=location.hash.slice(1).split('-');
 try{if(!k||k==='animador'){a=k||a;k=localStorage.getItem('ll-clave')}}catch{}
 if(!k)return avisa('Falta la última parte del link. Pide que te lo manden completo.');
 try{
- const b=new Uint8Array(await(await fetch('d.bin?v=55079658')).arrayBuffer());
+ const b=new Uint8Array(await(await fetch('d.bin?v=142e1c9d')).arrayBuffer());
  const c=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)),'AES-GCM',false,['decrypt']);
  const D=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},c,b.slice(12))));
  try{localStorage.setItem('ll-clave',k)}catch{}
