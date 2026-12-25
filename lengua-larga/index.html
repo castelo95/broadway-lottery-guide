@@ -2400,7 +2400,7 @@ var qrcode = function() {
 <script>
 function juego(D,CLAVE,esAnfi){
 const Q=D.q,F=D.f,DUR=12000,TOL=2500,SALA=D.s,BROKERS=["wss://broker.emqx.io:8084/mqtt", "wss://broker.hivemq.com:8884/mqtt"],PB=Q.findIndex(q=>q[5]);
-const FAM=['Gonzalo','Bárbara','Nico','Caro','Barb','Igna','Tere','Javier','Flori','Pedro','Mery','Sara'];
+const FAM=['Gonzalo','Bárbara','Nico','Caro','Barb','Igna','Tere','Javier','Flori','Pedro','Mery','Andrés','Sara'];
 const $=i=>document.getElementById(i),m=$('m');
 const lee=k=>{try{return JSON.parse(localStorage.getItem(SALA+k))}catch{return null}},guarda=(k,v)=>{try{localStorage.setItem(SALA+k,JSON.stringify(v))}catch{}};
 const azar=()=>Array.from(crypto.getRandomValues(new Uint8Array(6)),x=>x.toString(16).padStart(2,'0')).join('');
