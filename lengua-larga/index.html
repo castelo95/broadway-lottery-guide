@@ -62,6 +62,23 @@ input{width:100%;min-height:50px;border:3px solid var(--tinta);border-radius:16p
  .tele .chips>*{font-size:28px;min-height:64px;border-radius:32px;padding:0 28px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.boda{--sol:#FFF3E2;--crema:#FFE1A0}
+.boda .reloj{background:#ffc23c90}.boda .lengua{color:#FFF3E2}.boda .lengua.negra{color:#FFF3E2}.boda .grande,.boda #estado,.boda #control{color:#FFF3E2}.boda #control button{background:#FFC23C}.boda .ops .mia{color:#FFF3E2}.boda .ops b{color:#FFF3E2}.boda .ops .mia b{background:#FFC23C;color:#2A1028}
+.foto{display:block;width:calc(100% + 36px);margin:0 -18px;height:min(66vw,280px);object-fit:cover}
+.foto+.lengua{margin-top:-16px}
+.corta .foto{height:min(50vw,230px)}.corta .lengua{padding:22px 26px 58px}.corta .lengua h1{font-size:42px}.corta .lengua::after{height:26px;bottom:18px}
+.fpreg{display:block;width:100%;height:min(27vh,210px);object-fit:cover;border-radius:20px}
+.doble{background:var(--rojo);color:#FFF3E2;border-radius:16px;padding:1px 12px}
+@media(min-width:900px){
+ .tele .foto{width:100%;margin:0;height:auto;max-height:46vh;border-radius:28px}
+ .tele .foto+.lengua{margin-top:0}
+ .tele .lado{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;padding-top:26px;align-items:start}
+ .tele .lado>div{display:grid;gap:16px}.tele .lado .lengua{border-radius:28px;padding:22px 30px 28px;justify-self:stretch}.tele .lado .lengua::after{display:none}
+ .tele .lado .correcta,.tele .lado .lengua h1{font-size:46px!important}
+ .tele .dos{grid-template-columns:300px 1fr minmax(0,400px)}.tele #qr{width:300px}
+ .tele .dos .foto{max-height:300px;object-fit:cover}.tele .fpreg{height:25vh}
+}
 </style>
 </head>
 <body>
@@ -2377,39 +2394,9 @@ var qrcode = function() {
     return qrcode;
 }));
 </script>
-<script id="datos" type="application/json">
-[
-["¿Quién creó el grupo Lengua Largas en 2012?",["Barb","Nico","Gonzalo","Bárbara"],"Lo creó el 26 de abril de 2012. Nadie se ha callado desde entonces."],
-["¿Cómo le dice Gonzalo a Lucas?",["Lucrencio","Lucanor","Luchito","Don Lucas"],"“Un Grande Lucrencio!!!”, seguido de muchos 👏."],
-["¿Quién preguntó: “La gallina sigue viva? No la he visto últimamente”?",["Flori","Sara","Igna","Tere"],"Enero de 2026, mientras los demás andaban por la Carretera Austral."],
-["¿Cuántos 👏 mandó Gonzalo este año?",["458","58","158","258"],"De los 575 de todo el grupo. El resto aplaudió 117 veces entre todos."],
-["Mery partió a conocer Toledo en tren. ¿Dónde se bajó?",["En Oropesa","En Segovia","En Lourdes","En Ávila"],"Una señora le preguntó “que vienes a hacer acá”. Terminó cargando el celular en el baño de la estación."],
-["¿Qué fue lo primero que dijo Flori al llegar a Nueva York?",["“No hay gente linda”","“Tengo hambre”","“Qué frío más grande”","“Dónde está Justin”"],"Lo contó Tere. Igna la defendió: solo tiene ojos para uno."],
-["Según Jaci, ¿qué es la tristeza?",["Un pelotazo de su primo en la cara","Que se acabe el helado","Que le apaguen la tele","Que se vayan sus primas"],"“Cuando mi primo me tira un pelotazo en la cara”. No se dieron nombres."],
-["¿Quién dijo dos veces en el año: “Esos zapatitos nada que ver”?",["Javier","Igna","Nico","Mery"],"Una en junio y otra en agosto. Los zapatitos siguen en circulación."],
-["¿Qué animal paró el tráfico en el Central Park, según Tere?",["Una tortuga","Una ardilla","Un pato","Un caballo"],"“Un viejo paró el tráfico porque una tortuga estaba pasando por la calle”."],
-["“Con queso. Andas”. ¿Qué quiso decir Bárbara?",["Todas las anteriores","Con quién andas","Con queso andas","Estás con Andrés"],"Barb hizo una encuesta y la propia autora respondió: “Todas las anteriores”."],
-["¿Cómo es conocido Gonzalo en Philadelphia?",["GonzalA","Gonzo","Mister Gonza","Don Gonza"],"Javier mandó la foto que lo prueba en octubre de 2025."],
-["Igna fue al teatro en Buenos Aires. ¿Qué esperaba de la función?",["Que fuera corta","Que tuviera empanadas","Que fuera en español","Que saliera Messi"],"“Ni idea, solo espero que sea corto!”. Fue para mandarle un video a la suegra."],
-["¿Por qué Juan supo que el viejo pascuero de la foto era falso?",["Porque el real tiene mucho trabajo ahora","Porque no tenía barriga","Porque hablaba español","Porque andaba sin renos"],"Y porque estaría muerto de calor. El real no tiene tiempo para fotos."],
-["¿Quién votó por Chile en la final España contra Argentina?",["Gonzalo","Bárbara","Nico","Caro"],"Tere: “Se nota que estás trabajando en el sector público”."],
-["¿Qué premio ganó Igna al terminar el MBA?",["Al más divertido","Al mejor promedio","Al más puntual","Al mejor compañero"],"“En el mundo de los ciegos el tuerto es rey”."],
-["¿Quién mandó a la familia a “nada de llorar en la micro” el lunes después de la pedida?",["Barb","Flori","Bárbara","Caro"],"2 de marzo: “Animo con las emociones”."],
-["¿Qué se le quedó a Lucas en el baño de Sara?",["Una sunga","Un guante de arquero","La polera del Madrid","El poncho"],"Sara primero se la atribuyó a Juan. La abuela aclaró que era de Lucas."],
-["Competencia que inventó Mery en mayo: gana el que haga más…",["Deporte con lluvia","Días sin celular","Asados en un mes","Viajes en metro"],"Quedó anotado hasta en la descripción del grupo."],
-["Flori sobre Carrizal: “Vivimos la misma cantidad de personas que viven en…”",["La casa de Nico","Un ascensor","Vitacura entera","El Kioskoclub"],"Junio de 2025. Y todavía faltaba gente por llegar."],
-["¿Qué pidieron Igna y Nico para el amigo secreto?",["Un pimentero","Una parrilla","Calcetines","Un vinilo"],"Mery también lo pidió, pero en broma."],
-["¿Qué exigió Sara para su botella del amigo secreto?",["Que tuviera pajita","Que fuera amarilla","Que mantuviera el frío","Que no pesara"],"“Importante quiero con pajita”."],
-["Después de la despedida de Flori, ¿cuántas veces dijo Caro que habían escuchado “Baby”?",["16.086","86","1.608","100.000"],"Dato exacto, sin auditar."],
-["¿Quién se queda más veces con la última palabra del día?",["Nico","Tere","Barb","Gonzalo"],"91 noches del año. Barb, en cambio, abre la mañana."],
-["Gonzalo cumplió 60, pero ¿de cuánto dicen sus amigas que está?",["De 40","De 50","De 55","De 59"],"“Amada es testigo”, escribió él mismo."],
-["¿Quién es el dueño absoluto de “Con todo, sino pa que”?",["Gonzalo","Tere","Mery","Nico"],"La dijo las 13 veces que aparece este año."]
-]
-</script>
 <script>
-{
-const Q=JSON.parse(document.getElementById('datos').textContent),DUR=20000,TOL=2500;
-const SALA='ll25192482f79b76db19dd',BROKERS=["wss://broker.emqx.io:8084/mqtt", "wss://broker.hivemq.com:8884/mqtt", "wss://test.mosquitto.org:8081/mqtt", "wss://mqtt.eclipseprojects.io:443/mqtt"];
+function juego(D,CLAVE,esAnfi){
+const Q=D.q,F=D.f,DUR=12000,TOL=2500,SALA=D.s,BROKERS=["wss://broker.emqx.io:8084/mqtt", "wss://broker.hivemq.com:8884/mqtt"],PB=Q.findIndex(q=>q[5]);
 const FAM=['Gonzalo','Bárbara','Nico','Caro','Barb','Igna','Tere','Javier','Flori','Pedro','Mery','Sara'];
 const $=i=>document.getElementById(i),m=$('m');
 const lee=k=>{try{return JSON.parse(localStorage.getItem(SALA+k))}catch{return null}},guarda=(k,v)=>{try{localStorage.setItem(SALA+k,JSON.stringify(v))}catch{}};
@@ -2426,9 +2413,8 @@ function manda(t,o){const x=JSON.stringify(o);for(const c of cl)if(c.connected)c
 function red(){const on=cl.some(c=>c.connected);if(on!==conectado){conectado=on;if(on&&yo.n)saluda()}banner()}
 function banner(){const viejo=conectado&&!anfi&&yo.n&&!esAnfi&&Date.now()-oido>9000;$('estado').hidden=conectado&&!viejo;$('estado').textContent=conectado?'Esperando a que el animador abra la partida':'Conectando…'}
 
-const esAnfi=location.hash==='#animador';
 let yo=lee('yo')||{id:azar(),n:''},anfi=null,S=null,oido=0,resp=lee('resp')||{},fin=0,clave='';
-let modo=esAnfi?lee('modo'):null;addEventListener('hashchange',()=>location.reload());
+let modo=esAnfi?lee('modo'):null;
 
 /* ---------- animador ---------- */
 function nueva(){return{h:Date.now(),q:0,f:'sala',i:0,j:{},r:{},a:{}}}
@@ -2438,12 +2424,12 @@ function entra(id,n){n=String(n||'').trim().slice(0,18);if(!n||!/^[a-f0-9]{12}$/
   if(otro){if(Date.now()-(vistos[otro]||0)>9000){J[id]=J[otro];delete J[otro];if(anfi.a[otro]){anfi.a[id]=anfi.a[otro];delete anfi.a[otro]}return emite()}let k=2;while(Object.values(J).some(x=>x.n===n+' '+k))k++;n+=' '+k}
   if(Object.keys(J).length<40){J[id]={n,p:0,b:0};emite()}}
 const vistos={};
-function contesta(id,d){if(anfi.f!=='preg'||d.h!==anfi.h||d.i!==anfi.i||!anfi.j[id]||anfi.a[id]||![0,1,2,3].includes(d.o))return;const ms=Math.min(DUR,Math.max(0,+d.ms||0));anfi.a[id]={o:d.o,g:d.o===0?500+Math.round(500*(1-ms/DUR)):0};if(Object.keys(anfi.j).every(k=>anfi.a[k]))revela();else emite()}
+function contesta(id,d){if(anfi.f!=='preg'||d.h!==anfi.h||d.i!==anfi.i||!anfi.j[id]||anfi.a[id]||![0,1,2,3].includes(d.o))return;const ms=Math.min(DUR,Math.max(0,+d.ms||0));anfi.a[id]={o:d.o,g:d.o===0?(Q[anfi.i][5]?2:1)*(500+Math.round(500*(1-ms/DUR))):0};if(Object.keys(anfi.j).every(k=>anfi.a[k]))revela();else emite()}
 function pregunta(i){anfi.f='preg';anfi.i=i;anfi.a={};anfi.fin=Date.now()+DUR;emite()}
 function revela(){if(anfi.f!=='preg')return;anfi.f='res';for(const[k,v]of Object.entries(anfi.a))if(anfi.j[k]){anfi.j[k].p+=v.g;if(v.o===0)anfi.j[k].b++}emite()}
-function avanza(){if(anfi.f==='sala')pregunta(0);else if(anfi.f==='preg')revela();else if(anfi.f==='res'){if(anfi.i+1<Q.length)pregunta(anfi.i+1);else{anfi.f='fin';emite()}}else{const j=anfi.j;anfi=nueva();for(const k in j)anfi.j[k]={n:j[k].n,p:0,b:0};emite()}}
+function avanza(){if(anfi.f==='sala')pregunta(0);else if(anfi.f==='preg')revela();else if(anfi.f==='boda')pregunta(anfi.i+1);else if(anfi.f==='res'){if(anfi.i+1===PB){anfi.f='boda';emite()}else if(anfi.i+1<Q.length)pregunta(anfi.i+1);else{anfi.f='fin';emite()}}else{const j=anfi.j;anfi=nueva();for(const k in j)anfi.j[k]={n:j[k].n,p:0,b:0};emite()}}
 function control(){const c=$('control');c.hidden=!anfi||!modo;document.body.classList.toggle('con-control',!!anfi);if(!anfi)return;const n=Object.keys(anfi.j).length;
-  const t={sala:'Empezar',preg:'Revelar ahora',res:anfi.i+1<Q.length?'Siguiente pregunta':'Ver el podio',fin:'Jugar otra vez'}[anfi.f];let b=c.querySelector('button');if(!b){b=boton('','',()=>avanza());c.append(el('span','fuerte'),b)}b.textContent=t;b.disabled=anfi.f==='sala'&&!n;c.firstChild.textContent=anfi.f==='preg'?Object.keys(anfi.a).length+' de '+n+' listos':n+(n===1?' jugador':' jugadores')}
+  const t={sala:'Empezar',preg:'Revelar ahora',boda:'Partir',res:anfi.i+1===PB?'Ronda final':anfi.i+1<Q.length?'Siguiente pregunta':'Ver el podio',fin:'Jugar otra vez'}[anfi.f];let b=c.querySelector('button');if(!b){b=boton('','',()=>avanza());c.append(el('span','fuerte'),b)}b.textContent=t;b.disabled=anfi.f==='sala'&&!n;c.firstChild.textContent=anfi.f==='preg'?Object.keys(anfi.a).length+' de '+n+' listos':n+(n===1?' jugador':' jugadores')}
 function tomaControl(d){anfi=d;emite()}
 
 /* ---------- jugadores ---------- */
@@ -2455,6 +2441,7 @@ function elige(o){if(!S||S.f!=='preg'||(resp.h===S.h&&resp.i===S.i)||Date.now()>
 /* ---------- pantallas ---------- */
 function rank(max){const f=orde(S.j),t=Math.max(1,f[0]?.[1].p||1),u=el('ol','rank');let lis=f.map(([k,x],i)=>[k,x,i]);if(max&&lis.length>max){const mio=lis.find(x=>x[0]===yo.id);lis=lis.slice(0,max);if(mio&&!lis.includes(mio))lis.push(mio)}
   u.append(...lis.map(([k,x,i])=>{const l=el('li',k===yo.id?'yo':''),b=el('i');b.style.width=100*x.p/t+'%';l.append(el('span','',i+1),el('span','',x.n),el('div','',null,b),el('span','',fmt(x.p)));return l}));return u}
+const foto=(k,c)=>{const i=el('img',c||'foto');i.src=F[k];i.alt='';return i};
 function lengua(neg,...h){return el('div','lengua'+(neg?' negra':''),null,...h)}
 let elegido='';
 function entrada(){
@@ -2463,33 +2450,40 @@ function entrada(){
   const go=boton('grande','Elige tu nombre',()=>{const n=(inp.value.trim()||elegido);if(!n)return;yo.n=n;guarda('yo',yo);if(anfi&&!modo){modo='juego';guarda('modo',modo)}saluda();pinta(true)});
   const upd=()=>{const n=inp.value.trim()||elegido;go.disabled=!n;go.textContent=n?'Entrar como '+n:'Elige tu nombre';for(const b of c.children)b.setAttribute('aria-pressed',b.textContent===n)};
   c.append(...FAM.map(n=>boton(usados.includes(n)?'ya-esta':'',n,()=>{elegido=n;inp.value='';upd()})));inp.oninput=()=>{elegido='';upd()};upd();
-  m.replaceChildren(h,el('p','fuerte','¿Quién eres?'),c,el('p','fuerte','¿No estás o juegan en equipo?'),inp,go)}
-function qr(){const q=qrcode(0,'M');q.addData(location.href.split('#')[0]);q.make();const d=el('div');d.id='qr';d.innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true});return d}
+  m.replaceChildren(foto('lenguas'),h,el('p','fuerte','¿Quién eres?'),c,el('p','fuerte','¿No estás o juegan en equipo?'),inp,go)}
+const enlace=location.origin+location.pathname+'#'+CLAVE;
+function qr(){const q=qrcode(0,'M');q.addData(enlace);q.make();const d=el('div');d.id='qr';d.innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true});return d}
 function sala(){const js=Object.entries(S.j),tele=modo==='tele',c=el('div','chips');
   c.append(...js.map(([k,x])=>{const s=el('span','',x.n);if(anfi){const b=boton('','Sacar',()=>{delete anfi.j[k];(anfi.x||=[]).push(k);emite()});b.style.cssText='min-height:36px;padding:0 6px;background:none;text-decoration:underline;font-weight:400;font-size:15px';s.append(b)}return s}));
   const lista=el('div','',null,el('p','fuerte',js.length?'Ya están adentro':'Nadie ha entrado todavía'),c);lista.style.cssText='display:grid;gap:14px';
-  const dos=el('div','dos',null);if(anfi){dos.append(qr(),lista);dos.style.display=tele?'':'grid';dos.style.gap='20px'}else dos.append(lista);
+  const dos=el('div','dos',null);if(anfi){const cp=boton('grande','Copiar link para la familia',async()=>{try{await navigator.clipboard.writeText(enlace);cp.textContent='Copiado'}catch{cp.replaceWith(el('p','',enlace))}});lista.append(cp);dos.append(qr(),lista);if(tele)dos.append(foto('lenguas'));dos.style.display=tele?'':'grid';dos.style.gap='20px'}else dos.append(lista);
   m.replaceChildren(lengua(false,el('h1','',tele?'¿Quién es más Lengua Larga?':'¡Hola, '+yo.n+'!'),el('p','',tele?'Escanea el código y elige tu nombre':anfi?'Cuando estén todos, aprieta Empezar':'Partimos cuando estén todos')),dos)}
 function preg(){const q=Q[S.i],mia=resp.h===S.h&&resp.i===S.i?resp.o:null,tele=modo==='tele',n=Object.keys(S.j).length,a=Object.keys(S.a).length;
   const k='p'+S.h+S.i+mia;if(clave!==k){clave=k;const r=el('div','reloj',null,el('i')),ops=el('div','ops');ops.append(...orden(S.i).map((o,j)=>{const b=el(tele?'div':'button',mia===o?'mia':'',null,el('b','','ABCD'[j]),el('span','',q[1][o]));if(!tele){b.disabled=mia!=null;b.onclick=()=>elige(o)}return b}));
-   m.replaceChildren(r,el('div','arriba',null,el('span','','Pregunta '+(S.i+1)+' de '+Q.length),el('span','seg')),el('h2','preg',q[0]),ops,el('p','aviso'))}
+   m.replaceChildren(r,el('div','arriba',null,el('span','','Pregunta '+(S.i+1)+' de '+Q.length),...(q[5]?[el('span','doble','Vale doble')]:[]),el('span','seg')),el('h2','preg',q[0]),...(q[4]?[foto(q[3],'fpreg')]:[]),ops,el('p','aviso'))}
   m.querySelector('.aviso').textContent=tele||mia!=null?(a>=n?'Están todos':'Han respondido '+a+' de '+n):''}
 function res(){const q=Q[S.i],mio=S.a[yo.id],tele=modo==='tele',v=Object.entries(S.a).filter(x=>x[1].o===0).sort((a,b)=>b[1].g-a[1].g),h=[];
   if(tele)h.push(lengua(false,el('p','fuerte','La respuesta era'),el('h1','correcta',q[1][0])));
-  else h.push(lengua(!mio?.g,el('h1','',mio?mio.g?'¡Con todo!':'Plop':'Te dormiste'),el('p','fuerte',(mio?.g?'+'+fmt(mio.g):'0')+' puntos')),el('div','',null,el('p','fuerte','La respuesta era'),Object.assign(el('h2','correcta',q[1][0]),{style:'font-size:30px'})));
-  h.push(el('p','',q[2]));h.push(el('p','fuerte',v.length?'Primero en achuntarle: '+(S.j[v[0][0]]?.n||''):'Nadie le achuntó'));h.push(rank(tele?12:5));m.replaceChildren(...h)}
+  else h.push(lengua(!mio?.g,el('h1','',mio?mio.g?'¡Con todo!':'Plop':'Te dormiste'),el('p','fuerte',(mio?.g?'+'+fmt(mio.g):'0')+' puntos, vas en el lugar '+(1+orde(S.j).findIndex(x=>x[0]===yo.id)))),el('div','',null,el('p','fuerte','La respuesta era'),Object.assign(el('h2','correcta',q[1][0]),{style:'font-size:30px'})));
+  h.push(el('p','',q[2]),el('p','fuerte',v.length?'Primero en achuntarle: '+(S.j[v[0][0]]?.n||''):'Nadie le achuntó'));
+  if(tele)m.replaceChildren(el('div','lado',null,el('div','',null,...(q[3]?[foto(q[3])]:[]),...h),el('div','',null,rank(14))));
+  else m.replaceChildren(...(q[3]&&!q[4]?[foto(q[3])]:[]),...h,rank(5))}
+function boda(){const h=[lengua(false,el('p','fuerte','Ronda final'),el('h1','','Especial matrimonio de la Flori'),el('p','',(Q.length-PB)+' preguntas, y todas valen doble'))];
+  if(modo==='tele')m.replaceChildren(el('div','lado',null,el('div','',null,foto('argollas'),...h),el('div','',null,rank(14))));else m.replaceChildren(foto('argollas'),...h,rank(5))}
 function podio(){const f=orde(S.j),g=f[0]?.[1],pos=f.findIndex(x=>x[0]===yo.id),mio=S.j[yo.id];
-  const h=[lengua(false,el('p','fuerte','La lengua más larga es'),el('h1','',g?g.n:''),el('p','',g?fmt(g.p)+' puntos, '+g.b+' correctas':''))];
-  if(mio&&modo!=='tele')h.push(el('h2','',pos===0?'¡Ganaste!':'Quedaste en el lugar '+(pos+1)),el('p','',mio.b+' correctas de '+Q.length));h.push(rank());m.replaceChildren(...h)}
+  const tele=modo==='tele',h=[lengua(false,el('p','fuerte','La lengua más larga es'),el('h1','',g?g.n:''),el('p','',g?fmt(g.p)+' puntos, '+g.b+' correctas':''))];
+  if(mio&&modo!=='tele')h.push(el('h2','',pos===0?'¡Ganaste!':'Quedaste en el lugar '+(pos+1)),el('p','',mio.b+' correctas de '+Q.length));const pie=el('p','fuerte','Próxima parada: el matrimonio de Flori y Pedro. Con todo, sino pa que.');
+  if(tele)m.replaceChildren(el('div','lado',null,el('div','',null,foto('carrito'),...h,pie),el('div','',null,rank())));else m.replaceChildren(foto('carrito'),...h,rank(),pie)}
 function eligeModo(){m.replaceChildren(lengua(false,el('h1','','Eres el animador'),el('p','','Tú controlas cuándo pasa cada pregunta')),el('p','fuerte','¿Qué es este aparato?'),
-  boton('grande','La tele o un computador',()=>{modo='tele';guarda('modo',modo);pinta(true);control()}),boton('grande','Mi teléfono, y también juego',()=>{modo='juego';guarda('modo',modo);pinta(true);control()}),el('p','','La familia entra con el mismo link, sin la palabra #animador al final.'))}
+  boton('grande','La tele o un computador',()=>{modo='tele';guarda('modo',modo);pinta(true);control()}),boton('grande','Mi teléfono, y también juego',()=>{modo='juego';guarda('modo',modo);pinta(true);control()}),el('p','','En la pantalla siguiente aparece el código QR y el link para la familia.'))}
 function pinta(){
+  m.classList.toggle('corta',!!S&&(S.f==='res'||S.f==='boda'));document.body.classList.toggle('boda',!!S&&(S.f==='boda'||S.f==='fin'||S.f!=='sala'&&S.i>=PB));
   if(anfi)document.body.classList.toggle('tele',modo==='tele');
   if(anfi&&!modo){if(clave!=='modo'){clave='modo';eligeModo()}return}
   if(modo!=='tele'&&(!yo.n)){if(clave!=='ent'){clave='ent';entrada()}return}
   if(!S||(modo!=='tele'&&!S.j[yo.id])){if(clave!=='esp'){clave='esp';m.replaceChildren(lengua(false,el('h1','','¡Hola'+(yo.n?', '+yo.n:'')+'!'),el('p','','Entrando a la partida')),boton('grande','Cambiar nombre',()=>{yo.n='';guarda('yo',yo);pinta()}))}return}
   if(S.f==='preg')return preg();
-  const k=S.f+S.h+S.i+(S.f==='sala'?JSON.stringify(S.j):'');if(k===clave)return;const antes=clave.slice(0,3);clave=k;({sala,res,fin:podio})[S.f]?.();if(antes===S.f.slice(0,3))m.querySelector('.lengua').style.animation='none';else scrollTo(0,0)}
+  const k=S.f+S.h+S.i+(S.f==='sala'?JSON.stringify(S.j):'');if(k===clave)return;const antes=clave.slice(0,3);clave=k;({sala,res,boda,fin:podio})[S.f]?.();if(antes===S.f.slice(0,3))m.querySelector('.lengua').style.animation='none';else scrollTo(0,0)}
 
 /* ---------- partida ---------- */
 let oferta=null;
@@ -2501,7 +2495,7 @@ for(const u of BROKERS){try{const c=mqtt.connect(u,{clientId:'ll'+azar(),clean:t
 if(esAnfi){const g=lee('anfi');
   if(g){tomaControl(g)}
   else{m.replaceChildren(lengua(false,el('h1','','Preparando la partida')));setTimeout(()=>{
-    if(oferta){const o=oferta;m.replaceChildren(lengua(false,el('h1','','Ya hay una partida andando'),el('p','','La está llevando otro aparato')),boton('grande','Tomar el control aquí',()=>{const a={h:Date.now(),q:0,f:oferta.f==='preg'?'res':oferta.f,i:oferta.i,j:oferta.j,r:{},a:oferta.f==='preg'?{}:oferta.a};tomaControl(a)}),boton('grande','Solo quiero jugar',()=>{cedido=true;modo=null;history.replaceState(null,'',location.pathname+location.search);S=null;clave='';recibeEstado(o);pinta()}))}
+    if(oferta){const o=oferta;m.replaceChildren(lengua(false,el('h1','','Ya hay una partida andando'),el('p','','La está llevando otro aparato')),boton('grande','Tomar el control aquí',()=>{const a={h:Date.now(),q:0,f:oferta.f==='preg'?'res':oferta.f,i:oferta.i,j:oferta.j,r:{},a:oferta.f==='preg'?{}:oferta.a};tomaControl(a)}),boton('grande','Solo quiero jugar',()=>{cedido=true;modo=null;history.replaceState(null,'','#'+CLAVE);S=null;clave='';recibeEstado(o);pinta()}))}
     else tomaControl(nueva())},3500)}}
 else pinta();
 setInterval(()=>{if(anfi){if(anfi.f==='preg'&&Date.now()>anfi.fin+(Object.keys(anfi.a).length<Object.keys(anfi.j).length?TOL:0))revela()}const r=m.querySelector('.reloj i');if(r){const q=Math.max(0,fin-Date.now());r.style.transform='scaleX('+q/DUR+')';m.querySelector('.seg').textContent=q?Math.ceil(q/1000)+' s':'Tiempo'}},100);
@@ -2510,6 +2504,20 @@ setInterval(()=>{if(yo.n&&modo!=='tele')saluda()},4000);
 let luz;const prende=async()=>{try{luz=await navigator.wakeLock?.request('screen')}catch{}};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){prende();for(const c of cl)if(!c.connected)c.reconnect();if(anfi)emite();else saluda()}});document.addEventListener('click',prende,{once:true});
 }
+(async()=>{
+const avisa=t=>{document.getElementById('estado').textContent=t};
+addEventListener('hashchange',()=>location.reload());
+let[k,a]=location.hash.slice(1).split('-');
+try{if(!k||k==='animador'){a=k||a;k=localStorage.getItem('ll-clave')}}catch{}
+if(!k)return avisa('Falta la última parte del link. Pide que te lo manden completo.');
+try{
+ const b=new Uint8Array(await(await fetch('d.bin?v=55079658')).arrayBuffer());
+ const c=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)),'AES-GCM',false,['decrypt']);
+ const D=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},c,b.slice(12))));
+ try{localStorage.setItem('ll-clave',k)}catch{}
+ juego(D,k,a==='animador');
+}catch(e){console.error(e);avisa(e.name==='OperationError'?'El link está incompleto. Pide que te lo manden de nuevo.':'No cargó. Revisa tu conexión y vuelve a abrir el link.')}
+})();
 </script>
 </body>
 </html>
