@@ -51,6 +51,9 @@ input{width:100%;min-height:50px;border:3px solid var(--tinta);border-radius:16p
 #control{position:fixed;left:0;right:0;bottom:0;z-index:8;background:var(--tinta);color:var(--crema);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:14px;align-items:center;justify-content:center}
 #control button{background:var(--sol);color:var(--tinta);border-radius:30px;padding:0 28px;min-height:56px;font-family:'Bagel Fat One','Arial Black',Arial,sans-serif;font-size:22px}
 #control button:disabled{opacity:.4}
+#control .cero{background:none;color:#FFF3E2;font:700 16px Figtree,Arial,sans-serif;text-decoration:underline;padding:0 6px}
+.boda #control .cero{background:none;color:#FFF3E2}
+@media(max-width:500px){#control{gap:8px}#control button{padding:0 18px;font-size:19px}}
 #qr{background:var(--crema);border-radius:24px;padding:18px;align-self:center;width:min(280px,70vw)}#qr svg{display:block;width:100%;height:auto}
 @media(min-width:900px){
  .tele{font-size:26px}.tele #app{max-width:1240px;padding-inline:40px}
@@ -2427,9 +2430,11 @@ const vistos={};
 function contesta(id,d){if(anfi.f!=='preg'||d.h!==anfi.h||d.i!==anfi.i||!anfi.j[id]||anfi.a[id]||![0,1,2,3].includes(d.o))return;const ms=Math.min(DUR,Math.max(0,+d.ms||0));anfi.a[id]={o:d.o,g:d.o===0?(Q[anfi.i][5]?2:1)*(500+Math.round(500*(1-ms/DUR))):0};if(Object.keys(anfi.j).every(k=>anfi.a[k]))revela();else emite()}
 function pregunta(i){anfi.f='preg';anfi.i=i;anfi.a={};anfi.fin=Date.now()+DUR;emite()}
 function revela(){if(anfi.f!=='preg')return;anfi.f='res';for(const[k,v]of Object.entries(anfi.a))if(anfi.j[k]){anfi.j[k].p+=v.g;if(v.o===0)anfi.j[k].b++}emite()}
-function avanza(){if(anfi.f==='sala')pregunta(0);else if(anfi.f==='preg')revela();else if(anfi.f==='boda')pregunta(anfi.i+1);else if(anfi.f==='res'){if(anfi.i+1===PB){anfi.f='boda';emite()}else if(anfi.i+1<Q.length)pregunta(anfi.i+1);else{anfi.f='fin';emite()}}else{const j=anfi.j;anfi=nueva();for(const k in j)anfi.j[k]={n:j[k].n,p:0,b:0};emite()}}
+function avanza(){if(anfi.f==='sala')pregunta(0);else if(anfi.f==='preg')revela();else if(anfi.f==='boda')pregunta(anfi.i+1);else if(anfi.f==='res'){if(anfi.i+1===PB){anfi.f='boda';emite()}else if(anfi.i+1<Q.length)pregunta(anfi.i+1);else{anfi.f='fin';emite()}}else reinicia()}
+/* parte de cero: los que siguen conectados vuelven a entrar solos */
+function reinicia(){anfi=nueva();emite()}
 function control(){const c=$('control');c.hidden=!anfi||!modo;document.body.classList.toggle('con-control',!!anfi);if(!anfi)return;const n=Object.keys(anfi.j).length;
-  const t={sala:'Empezar',preg:'Revelar ahora',boda:'Partir',res:anfi.i+1===PB?'Ronda final':anfi.i+1<Q.length?'Siguiente pregunta':'Ver el podio',fin:'Jugar otra vez'}[anfi.f];let b=c.querySelector('button');if(!b){b=boton('','',()=>avanza());c.append(el('span','fuerte'),b)}b.textContent=t;b.disabled=anfi.f==='sala'&&!n;c.firstChild.textContent=anfi.f==='preg'?Object.keys(anfi.a).length+' de '+n+' listos':n+(n===1?' jugador':' jugadores')}
+  const t={sala:'Empezar',preg:'Revelar',boda:'Partir',res:anfi.i+1===PB?'Ronda final':anfi.i+1<Q.length?'Siguiente pregunta':'Ver el podio',fin:'Jugar otra vez'}[anfi.f];let b=c.querySelector('button');if(!b){b=boton('','',()=>avanza());const z=boton('cero','Reiniciar',()=>{if(z.dataset.ok){delete z.dataset.ok;z.textContent='Reiniciar';reinicia()}else{z.dataset.ok=1;z.textContent='¿Seguro?';setTimeout(()=>{delete z.dataset.ok;z.textContent='Reiniciar'},4000)}});c.append(el('span','fuerte'),b,z)}b.textContent=t;b.disabled=anfi.f==='sala'&&!n;c.firstChild.textContent=anfi.f==='preg'?Object.keys(anfi.a).length+' de '+n+' listos':n+(n===1?' jugador':' jugadores')}
 function tomaControl(d){anfi=d;emite()}
 
 /* ---------- jugadores ---------- */
@@ -2511,7 +2516,7 @@ let[k,a]=location.hash.slice(1).split('-');
 try{if(!k||k==='animador'){a=k||a;k=localStorage.getItem('ll-clave')}}catch{}
 if(!k)return avisa('Falta la última parte del link. Pide que te lo manden completo.');
 try{
- const b=new Uint8Array(await(await fetch('d.bin?v=142e1c9d')).arrayBuffer());
+ const b=new Uint8Array(await(await fetch('d.bin?v=fff788ea')).arrayBuffer());
  const c=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',new TextEncoder().encode(k)),'AES-GCM',false,['decrypt']);
  const D=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},c,b.slice(12))));
  try{localStorage.setItem('ll-clave',k)}catch{}
